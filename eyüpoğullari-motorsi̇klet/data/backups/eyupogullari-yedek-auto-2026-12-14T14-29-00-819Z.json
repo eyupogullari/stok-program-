@@ -1,0 +1,473 @@
+{
+  "app": "EYÜPOĞULLARI MOTORSİKLET",
+  "exportedAt": "2026-12-14T14:29:00.820Z",
+  "target": "auto",
+  "database": {
+    "version": 2,
+    "patronAuth": {
+      "code": "PATRON01",
+      "name": "Eyüp Test",
+      "salt": "e5bf36ae54316381f5c30efb3595b706",
+      "passwordHash": "c6141a3a09e60660e7c7b98f066f7f616b5d0acb57ca73e7b80969f5391176c8faee13986fbec23d48dd1793badcb8dcc3fb65a77ade300a48c97480b0a1222c",
+      "recoveryKeySalt": "cc48cc9429f7ebd65e1e71800d691551",
+      "recoveryKeyHash": "d56b02f138fc5b8165ad45b0acaec527c8a915d82987def7dc2f259309d9a898eac6a6cc767124ee67bf7585345ee82880eea1b31e105819777bbecd152f228e",
+      "recoveryKeyCreatedAt": "2026-12-14T14:29:00.818Z",
+      "oneTimeSetupCompleted": true,
+      "claimedAt": "2026-12-14T14:29:00.818Z"
+    },
+    "jobs": [
+      {
+        "id": "job-1",
+        "customerId": "cust-1",
+        "customerName": "Ahmet Yılmaz",
+        "customerTcNo": "",
+        "phone": "0532 456 78 90",
+        "plate": "34 ABC 123",
+        "chassisNo": "WB12345CH7890123",
+        "motorModel": "Yamaha MT-07 2022",
+        "initialKm": "18.420",
+        "existingDamageNote": "Sağ yan granajda hafif çizik mevcut.",
+        "price": 1250,
+        "costEstimate": 780,
+        "technicianId": "tech-ahmet",
+        "technicianName": "Ahmet",
+        "status": "Beklemede",
+        "deliveryDate": "2026-12-18",
+        "issueDescription": "Motor çalışmıyor, marş basmıyor. Zincir ve fren kontrolü gerekli.",
+        "completedNotifiedAt": null,
+        "photos": {
+          "front": null,
+          "left": null,
+          "right": null,
+          "back": null,
+          "oldPart": null
+        },
+        "createdAt": "2026-12-14T01:29:19.165Z",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "job-2",
+        "customerId": "cust-2",
+        "customerName": "Burak Öztürk",
+        "phone": "0533 221 44 10",
+        "plate": "34 AB 1298",
+        "chassisNo": "JYARM17E00001298",
+        "motorModel": "MT-07",
+        "initialKm": "24.100",
+        "price": 1850,
+        "costEstimate": 1100,
+        "technicianId": "tech-ahmet",
+        "technicianName": "Ahmet",
+        "status": "Beklemede",
+        "deliveryDate": "2026-12-16",
+        "issueDescription": "Zincir ve yağ bakımı",
+        "completedNotifiedAt": null,
+        "photos": {
+          "front": null,
+          "left": null,
+          "right": null,
+          "back": null,
+          "oldPart": null
+        },
+        "createdAt": "2026-12-14T01:29:19.165Z",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "job-3",
+        "customerId": "cust-3",
+        "customerName": "Emre Şahin",
+        "phone": "0544 712 88 99",
+        "plate": "34 KL 7701",
+        "chassisNo": "MLHJC79A0N5007701",
+        "motorModel": "Honda CB250",
+        "initialKm": "11.200",
+        "price": 2400,
+        "costEstimate": 1650,
+        "technicianId": "tech-ahmet",
+        "technicianName": "Ahmet",
+        "status": "Devam Ediyor",
+        "deliveryDate": "2026-12-15",
+        "issueDescription": "Lastik değişimi",
+        "completedNotifiedAt": null,
+        "photos": {
+          "front": null,
+          "left": null,
+          "right": null,
+          "back": null,
+          "oldPart": null
+        },
+        "createdAt": "2026-12-14T01:29:19.165Z",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "job-4",
+        "customerId": "cust-4",
+        "customerName": "Caner Aydın",
+        "phone": "0555 903 11 22",
+        "plate": "34 MN 3344",
+        "chassisNo": "MH3RG46100003344",
+        "motorModel": "Yamaha R25",
+        "initialKm": "15.800",
+        "price": 950,
+        "costEstimate": 540,
+        "technicianId": "tech-ahmet",
+        "technicianName": "Ahmet",
+        "status": "Tamamlandı",
+        "deliveryDate": "2026-12-13",
+        "issueDescription": "Fren balata değişimi",
+        "completedNotifiedAt": "2026-12-14T01:29:19.165Z",
+        "photos": {
+          "front": null,
+          "left": null,
+          "right": null,
+          "back": null,
+          "oldPart": null
+        },
+        "createdAt": "2026-12-14T01:29:19.165Z",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "job-5",
+        "customerId": "cust-5",
+        "customerName": "Mehmet Demir",
+        "phone": "0535 618 45 60",
+        "plate": "34 XYZ 456",
+        "chassisNo": "JYARM04E00000456",
+        "motorModel": "Yamaha MT-07",
+        "initialKm": "32.000",
+        "price": 3100,
+        "costEstimate": 1950,
+        "technicianId": "tech-ahmet",
+        "technicianName": "Ahmet",
+        "status": "Beklemede",
+        "deliveryDate": "2026-12-19",
+        "issueDescription": "Periyodik bakım ve debriyaj kontrolü",
+        "completedNotifiedAt": null,
+        "photos": {
+          "front": null,
+          "left": null,
+          "right": null,
+          "back": null,
+          "oldPart": null
+        },
+        "createdAt": "2026-12-14T01:29:19.165Z",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "job-6",
+        "customerId": "cust-6",
+        "customerName": "Ayşe Kaya",
+        "phone": "0536 312 77 89",
+        "plate": "06 ABC 789",
+        "chassisNo": "ZDCKF40A0PF000789",
+        "motorModel": "Honda PCX",
+        "initialKm": "9.450",
+        "price": 1450,
+        "costEstimate": 850,
+        "technicianId": "tech-ahmet",
+        "technicianName": "Ahmet",
+        "status": "Devam Ediyor",
+        "deliveryDate": "2026-12-14",
+        "issueDescription": "Varyatör kayış ve ön fren balatası değişimi",
+        "completedNotifiedAt": null,
+        "photos": {
+          "front": null,
+          "left": null,
+          "right": null,
+          "back": null,
+          "oldPart": null
+        },
+        "createdAt": "2026-12-14T01:29:19.165Z",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      }
+    ],
+    "parts": [
+      {
+        "id": "part-83ba2bea",
+        "barcode": "8699988776655",
+        "name": "Manuel Barkodlu Zincir",
+        "category": "MOTOR",
+        "quantity": 5,
+        "minCritical": 3,
+        "costPrice": 300,
+        "salePrice": 420,
+        "compatibleModels": "Tüm Modeller",
+        "updatedAt": "2026-12-14T01:29:39.516Z"
+      },
+      {
+        "id": "part-a902eb85",
+        "barcode": "8691234567906",
+        "name": "Oto Barkodlu Buji",
+        "category": "MOTOR",
+        "quantity": 5,
+        "minCritical": 3,
+        "costPrice": 120,
+        "salePrice": 180,
+        "compatibleModels": "Tüm Modeller",
+        "updatedAt": "2026-12-14T01:29:39.033Z"
+      },
+      {
+        "id": "part-1",
+        "barcode": "8691234567890",
+        "name": "Fren Balatası",
+        "category": "MOTOR",
+        "subcategory": "Fren & Balata",
+        "quantity": 5,
+        "minCritical": 4,
+        "costPrice": 175,
+        "salePrice": 250,
+        "compatibleModels": "Honda PCX 125/150, Activa 125, NMAX 155",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "part-2",
+        "barcode": "8691012345678",
+        "name": "Zincir Dişlisi 15T",
+        "category": "MOTOR",
+        "subcategory": "Zincir & Dişli",
+        "quantity": 12,
+        "minCritical": 3,
+        "costPrice": 210,
+        "salePrice": 310,
+        "compatibleModels": "Yamaha YBR 125, Honda CB125F, Suzuki GSX125",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "part-3",
+        "barcode": "8691012345520",
+        "name": "Zincir (Motor Zinciri) - 520H",
+        "category": "MOTOR",
+        "subcategory": "Zincir & Dişli",
+        "quantity": 9,
+        "minCritical": 3,
+        "costPrice": 400,
+        "salePrice": 460,
+        "compatibleModels": "Yamaha MT-07, Honda CB250, Tüm 250-700cc",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "part-4",
+        "barcode": "8691012345681",
+        "name": "Zincir 428H 120 Bakla",
+        "category": "MOTOR",
+        "subcategory": "Zincir & Dişli",
+        "quantity": 8,
+        "minCritical": 3,
+        "costPrice": 245,
+        "salePrice": 340,
+        "compatibleModels": "Honda CB125F, Bajaj Pulsar 125, TVS Apache 125",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "part-5",
+        "barcode": "8691012345689",
+        "name": "Zincir Yağı Sprey",
+        "category": "MOTOR",
+        "subcategory": "Zincir & Dişli",
+        "quantity": 25,
+        "minCritical": 5,
+        "costPrice": 115,
+        "salePrice": 185,
+        "compatibleModels": "Tüm Motosikletler, 100-250cc",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "part-6",
+        "barcode": "8691012345685",
+        "name": "Granaj Sağ Panel - Siyah",
+        "category": "GRANAJ",
+        "subcategory": "Ön & Yan Grenaj",
+        "quantity": 3,
+        "minCritical": 4,
+        "costPrice": 640,
+        "salePrice": 890,
+        "compatibleModels": "Bajaj Pulsar NS200",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      },
+      {
+        "id": "part-7",
+        "barcode": "8691012345692",
+        "name": "Ön Lastik 90/90-18",
+        "category": "LASTİK",
+        "subcategory": "Ön Lastik",
+        "quantity": 8,
+        "minCritical": 3,
+        "costPrice": 920,
+        "salePrice": 1350,
+        "compatibleModels": "Tüm 18\" Jant - Scooter",
+        "updatedAt": "2026-12-14T01:29:19.165Z"
+      }
+    ],
+    "categories": [
+      {
+        "id": "cat-motor",
+        "name": "MOTOR",
+        "subcategories": [
+          "Silindir Başlığı",
+          "Silindir Üst Kapağı",
+          "Zincir & Dişli",
+          "Fren & Balata",
+          "Varyatör & Debriyaj"
+        ]
+      },
+      {
+        "id": "cat-granaj",
+        "name": "GRANAJ",
+        "subcategories": [
+          "Ön & Yan Grenaj",
+          "Arka Kuyruk & Çamurluk",
+          "Ayna & Aydınlatma"
+        ]
+      },
+      {
+        "id": "cat-lastik",
+        "name": "LASTİK",
+        "subcategories": [
+          "Ön Lastik",
+          "Arka Lastik",
+          "İç Lastik & Sibop"
+        ]
+      }
+    ],
+    "pendingEdits": [],
+    "technicians": [],
+    "mechanics": [
+      {
+        "id": "mech-1",
+        "initials": "MU",
+        "name": "Mehmet Usta",
+        "tag": "Peşin Ödemeci",
+        "discountRate": 10,
+        "debt": 3250,
+        "lastTxLabel": "2 gün önce",
+        "note": "Güvenilir müşteri",
+        "delayDays": 0
+      },
+      {
+        "id": "mech-2",
+        "initials": "AU",
+        "name": "Ali Usta",
+        "tag": "Sözünde Durur",
+        "discountRate": 5,
+        "debt": 0,
+        "lastTxLabel": "1 hafta önce",
+        "note": "Düzenli müşteri",
+        "delayDays": 0
+      },
+      {
+        "id": "mech-3",
+        "initials": "HU",
+        "name": "Hasan Usta",
+        "tag": "Geç Ödemeci",
+        "discountRate": 0,
+        "debt": 1850,
+        "lastTxLabel": "14 gün gecikme",
+        "note": "Riskli",
+        "delayDays": 14
+      }
+    ],
+    "esnafSales": [
+      {
+        "id": "es-1",
+        "mechanicId": "mech-1",
+        "mechanicName": "Mehmet Usta",
+        "partId": "part-3",
+        "partName": "Zincir (Motor Zinciri) - 520H",
+        "quantity": 1,
+        "costPrice": 400,
+        "listPrice": 460,
+        "discountRate": 10,
+        "finalPrice": 414,
+        "profit": 14,
+        "paymentMethod": "Peşin Nakit",
+        "createdAt": "2026-12-14T01:29:19.165Z"
+      }
+    ],
+    "logs": [
+      {
+        "id": "log-3acab4d3",
+        "timestamp": "2026-12-14T14:29:00.819Z",
+        "actorId": "patron",
+        "actorName": "Eyüp Test",
+        "actorRole": "patron",
+        "actionType": "KURULUM",
+        "summary": "Patron hesabı (PATRON01) ve tek kullanımlık kurtarma anahtarı oluşturuldu."
+      },
+      {
+        "id": "log-2f1f05ab",
+        "timestamp": "2026-12-14T01:29:39.516Z",
+        "actorId": "patron",
+        "actorName": "Eyüp Bey",
+        "actorRole": "patron",
+        "actionType": "YENİ PARÇA",
+        "summary": "Manuel Barkodlu Zincir (MOTOR · 8699988776655) stoka eklendi (5 adet)."
+      },
+      {
+        "id": "log-a921a040",
+        "timestamp": "2026-12-14T01:29:39.033Z",
+        "actorId": "patron",
+        "actorName": "Eyüp Bey",
+        "actorRole": "patron",
+        "actionType": "YENİ PARÇA",
+        "summary": "Oto Barkodlu Buji (MOTOR · 8691234567906) stoka eklendi (5 adet)."
+      },
+      {
+        "id": "log-a061e8cc",
+        "timestamp": "2026-12-14T01:29:32.305Z",
+        "actorId": "patron",
+        "actorName": "Eyüp Bey",
+        "actorRole": "patron",
+        "actionType": "KURULUM",
+        "summary": "Patron hesabı (PATRON01) oluşturuldu."
+      }
+    ],
+    "settings": {
+      "labelPrinter": "Otomatik Algıla",
+      "labelPrinterName": "Sistem Varsayılan Etiket Yazıcısı (Termal)",
+      "formPrinter": "Otomatik Algıla",
+      "formPrinterName": "Sistem Varsayılan Belge Yazıcısı (A4)",
+      "formPrintMode": "two-part-a4",
+      "labelSize": "50x30",
+      "labelConfig": {
+        "brandTitle": "EYÜPOĞULLARI",
+        "footerPrefix": "Uyumlu:",
+        "customNote": "",
+        "showBrandTitle": true,
+        "showCategory": false,
+        "showPrice": false,
+        "showCompatibleModels": true,
+        "fontScale": 1
+      },
+      "dailyWaitingFee": 150,
+      "faultDetectionFee": 300,
+      "patronControlsPriceVisibility": true,
+      "remotePatronOnlyLock": false,
+      "whatsappTemplate": "Sayın {MUSTERI_ADI}, {PLAKA} plakalı {MODEL} motosikletinizin servis ve onarım işlemleri tamamlanmıştır. Toplam tutar: {TUTAR}. Günlük bekleme ücreti başlamaması için aracınızı teslim almanızı rica ederiz. — EYÜPOĞULLARI MOTORSİKLET",
+      "kabulFormTitle": "1. MOTOSİKLET SERVİS KABUL VE TESLİMAT FORMU",
+      "kabulFormClauses": [
+        "1. Tamir Süresi Rızası: Müşteri, parça temini, servis yoğunluğu veya ek arıza tespiti nedeniyle azami tamir süresi kısıtlaması olmaksızın aracını onarım için bıraktığını kabul ve beyan eder; süre uzaması nedeniyle servis aleyhine tazminat veya hak talebinde bulunmayacağını onaylar.",
+        "2. Bildirim Sonrası Yer İşgal Ücreti: Aracın onarımı tamamlanıp müşteriye (WhatsApp, SMS veya telefon ile) bilgi verildikten sonra teslim alınmayan her gün için serviste geçerli Günlük Bekleme / Yer İşgal Ücreti uygulanır ve araç tesliminden önce tahsil edilir.",
+        "3. Değerli ve Kişisel Eşya Sorumluluğu: Motosiklet üzerinde, sepetinde veya çantasında bırakılan kask, eldiven, kamera, ruhsat, nakit para ve her türlü kişisel ya da değerli eşyanın sorumluluğu tamamen müşteriye aittir; bu eşyaların kaybolmasından veya zarar görmesinden servis sorumlu değildir.",
+        "4. Çıkan Eski Parçalar: Onarım sırasında değiştirilen eski parçalar araç teslim anında müşteri tarafından talep edilip alınmazsa, sonraki günlerde eski parça üzerinde hiçbir hak veya iade talep edilemez; servis tarafından hurdaya ayrılır.",
+        "5. Ek Arıza ve Arıza Tespit Ücreti: Söküm sonrası tespit edilen ek arızalarda müşteriye bilgi verilerek onay alınır. Müşteri onarımdan vazgeçerse Arıza Tespit Ücreti ve o ana kadar kullanılan parça/işçilik bedeli tahsil edilir.",
+        "6. Yol Kontrolü ve Teslim Şartı: Onarımın düzgün yapıldığını doğrulamak amacıyla servis yetkilisinin kısa kontrol sürüşü yapmasına müşteri izin verir. Servis ve varsa bekleme ücretleri tamamen ödenmeden araç teslim edilmez."
+      ],
+      "kayipFormTitle": "2. FORM GETİRMEDİ — KAYIP BEYANI VE ARAÇ TESLİM TUTANAĞI",
+      "kayipFormClauses": [
+        "1. Kayıp Form ve Hükümsüzlük Beyanı: İşbu tutanağı imzalayan müşteri, araç kabulünde kendisine verilen 1. Nüsha Kabul Formunu kaybettiğini veya yanında getirmediğini beyan eder; eski formun sonradan ibraz edilmesi halinde hiçbir geçerliliği kalmadığını kabul eder.",
+        "2. Mülkiyet ve Yetki Taahhüdü: Aracı teslim almaya kanunen yetkili kişi/malik olduğunu; ruhsat sahibi veya üçüncü kişilerin ileride doğabilecek tüm itiraz ve taleplerinden bizzat sorumlu olduğunu ve servisi her türlü hukuki/maddi sorumluluktan ari tuttuğunu kabul eder.",
+        "3. Eksiksiz Teslim ve İbra: Motosikleti kontrol ederek çalışır ve eksiksiz teslim aldığını, tüm servis ve varsa yer işgal ücretlerini ödediğini, teslim anında almadığı eski parçalar ve kişisel eşyalar için sonradan hak talep etmeyeceğini imzalar."
+      ],
+      "backupPhoneAuto": true,
+      "backupPcAuto": true,
+      "backupCloudAuto": false,
+      "lastBackupAt": "2026-12-14T01:29:32.305Z"
+    },
+    "recentPartSearches": [
+      "balata",
+      "yağ filtresi"
+    ],
+    "updatedAt": "2026-12-14T14:29:00.819Z",
+    "patronResetToFirstRun": false
+  }
+}

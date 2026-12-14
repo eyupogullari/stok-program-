@@ -1,0 +1,6 @@
+{
+  "name": "EYÜPOĞULLARI MOTORSİKLET",
+  "description": "EYÜPOĞULLARI MOTORSİKLET servis iş emri, stok, barkod etiket, motor teslim fotoğrafı, esnaf iskonto ve veresiye yönetim sistemi.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

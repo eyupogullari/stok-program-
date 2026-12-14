@@ -1,0 +1,57 @@
+EYÜPOĞULLARI MOTORSİKLET - BİLGİSAYARA KURULUM VE SÜREKLİ ÇALIŞMA REHBERİ
+=========================================================================
+
+1) ANA BİLGİSAYARA KURULUM (TEK SEFERLİK)
+-----------------------------------------
+1. Program dosyalarını bilgisayarınızda kalıcı bir klasöre çıkarın:
+   Örnek: C:\EyupogullariServis
+2. Klasör içindeki "kurulum\1-KURULUM-VE-BASLAT.bat" dosyasına sağ tıklayıp
+   "Yönetici olarak çalıştır" seçin.
+   (Yönetici izni, dükkan Wi-Fi ağındaki telefonların bağlanabilmesi için
+   Windows Güvenlik Duvarında 3000 numaralı portu otomatik açar.)
+3. Bilgisayarınızda Node.js kurulu değilse program indirme sayfasını açar;
+   "LTS" sürümünü kurup aynı dosyayı tekrar çalıştırmanız yeterlidir.
+4. Kurulum bittiğinde:
+   - Masaüstüne "EYÜPOĞULLARI MOTORSİKLET" kısayolu eklenir.
+   - Windows Başlangıç klasörüne otomatik başlatıcı eklenir (PC her açıldığında
+     siyah pencere açılmadan arka planda sessizce ve sürekli çalışır).
+
+2) BİLGİSAYARIN SÜREKLİ ÇALIŞIR KALMASI İÇİN ÖNEMLİ AYAR
+---------------------------------------------------------
+Ana bilgisayar uyku moduna geçerse Wi-Fi üzerinden bağlı telefon/tabletler
+erişemez. Bunun için Windows'ta:
+  Ayarlar -> Sistem -> Güç ve Pil (veya Güç Seçenekleri)
+  -> Ekranı kapat: 15 dk (serbest)
+  -> Bilgisayarı uyku moduna geçir: HİÇBİR ZAMAN (Prizde)
+
+3) DÜKKAN WI-FI ÜZERİNDEN TELEFON VE TABLET BAĞLANTISI
+------------------------------------------------------
+- Program içinde Patron ile girip "Ayarlar -> Dükkan Wi-Fi Ağı" bölümündeki
+  http://192.168.x.x:3000 adresini kopyalayın.
+- Patron olarak yeni teknisyen kaydederken kayıtlı numarasına bu bağlantı
+  adresi WhatsApp üzerinden otomatik gönderilir.
+- Aynı Wi-Fi'ye bağlı telefon/tablet tarayıcısına bu adresi yazın ve
+  "Ana Ekrana Ekle" diyerek uygulama simgesi gibi kullanın.
+
+4) PC KULLANIMI & ESC KISAYOLU
+------------------------------
+- Bilgisayarda açık pencere yokken klavyeden ESC tuşuna bastığınızda
+  programı güvenli biçimde kapatma penceresi açılır.
+
+5) İLERİDE İNTERNETTEN UZAKTAN SADECE PATRON BAĞLANMAK İSTERSE
+--------------------------------------------------------------
+- "Ayarlar" ekranından "Dükkan Dışı Erişimde Yalnızca Patron Kilidi" anahtarını
+  AÇIK yapın (böylece teknisyenler sadece dükkan Wi-Fi'sinden girebilir).
+- Ücretsiz ve güvenli uzak bağlantı için ana bilgisayara "Tailscale" veya
+  "Cloudflare Tunnel" kurup 3000 portunu bağlamanız yeterlidir.
+
+6) PATRON ŞİFRESİNİ UNUTURSANIZ
+-------------------------------
+Verilerinizi (müşteriler, stoklar, teknisyenler) SİLMEDEN şifre yenilemek için
+"kurulum\Patron-Sifre-Sifirla.bat" dosyasına çift tıklayıp yeni şifre yazın
+veya Profilim ekranından oluşturduğunuz Tek Kullanımlık Kurtarma Anahtarını kullanın.
+
+7) GÜNCELLEME VEYA DURDURMA
+---------------------------
+- Arka plan sunucusunu durdurmak için: "kurulum\Durdur.bat"
+- Tekrar gizli başlatmak için: "kurulum\ArkaPlan-Calistir.vbs"
